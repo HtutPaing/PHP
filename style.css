@@ -1,0 +1,204 @@
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* header အတွက်*/
+.modern-navbar {
+    background: rgba(0, 0, 0, 0.75); 
+    backdrop-filter: blur(10px);
+    margin: 20px auto;
+    padding: 10px 25px;
+    border-radius: 50px; 
+    max-width: 95%;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.logo {
+    height: 40px;
+}
+
+.brand-text {
+    color: white;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: white;
+    margin: 0 10px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #0d6efd;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.user-text {
+    color: white;
+    margin-right: 10px;
+}
+
+.nav-btn {
+    padding: 8px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.login {
+    background: #0d6efd;
+    color: white;
+}
+
+.login:hover {
+    background: #084298;
+}
+
+
+.logout {
+    background: #dc3545;
+    color: white;
+}
+
+.logout:hover {
+    background: #a71d2a;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1); 
+}
+
+.modern-offcanvas {
+    background: #111;
+    color: white;
+}
+
+@media (max-width: 991px) {
+        body {
+            padding-top: -10px;
+        }
+        
+        .modern-navbar {
+            border-radius: 20px;
+            margin: 10px;
+            padding: 10px 15px;
+            max-width: calc(100% - 20px);
+        }
+        
+        .navbar-collapse {
+            background: rgba(0, 0, 0, 0.95);
+            border-radius: 20px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+        
+        .nav-link {
+            margin: 12px 0;
+            text-align: center;
+            padding: 8px 0;
+            display: block;
+        }
+        
+        .nav-link::after {
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after {
+            width: 50%;
+        }
+        
+        .nav-btn {
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            text-align: center;
+        }
+        
+        .user-text {
+            text-align: center;
+            display: block;
+            margin: 10px 0;
+        }
+        
+        .navbar-collapse .d-lg-flex {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .brand-text{
+            font-size: small;
+        }
+    }
+
+
+/* Footer အတွက်*/
+.footer-section {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    position: relative;
+    }
+
+    .footer-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #00c6ff;
+    font-weight: bold;
+    }
+    
+    .footer-text {
+    font-size: 14px;
+    color: #d1d1d1;
+    line-height: 1.6;
+    }
+
+    .footer-link {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: 0.3s;   
+    }
+
+    .footer-link:hover {
+    color: #00c6ff;
+    transform: translateX(5px);
+    }
+
+    .footer-line {
+    border-color: rgba(255,255,255,0.2);
+    }
+
+    .social-icons a {
+    color: white;
+    font-size: 18px;
+    margin: 0 10px;
+    transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+    color: #00c6ff;
+    transform: scale(1.2);
+    }
